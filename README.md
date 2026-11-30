@@ -29,6 +29,31 @@ et des systèmes d'IA taillés pour les PME et TPE.
 
 ## Réalisations
 
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/actia-mickael/veille-strategique-ia"><img src="assets/veille.png" alt="Veille stratégique IA" width="100%"></a>
+<br><sub><b>Veille stratégique IA</b> · la semaine, déjà synthétisée</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/actia-mickael/chargement-3d-conteneurs"><img src="assets/chargement-3d.png" alt="Chargement 3D" width="100%"></a>
+<br><sub><b>Chargement 3D</b> · un conteneur rempli à 88 %</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/actia-mickael/supervision-atelier"><img src="assets/supervision.png" alt="Supervision d'atelier" width="100%"></a>
+<br><sub><b>Supervision d'atelier</b> · qui est à quel poste, maintenant</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/actia-mickael/tradeact-decision-boursiere"><img src="assets/tradeact.png" alt="TradeAct" width="100%"></a>
+<br><sub><b>TradeAct</b> · une carte par valeur, tout se lit d'un coup d'œil</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Captures des applications réelles. Cliquez sur une image pour ouvrir sa présentation.</sub></p>
+
 ### 💼 Pour mes clients
 
 > Code confidentiel, dépôts privés. Les présentations détaillées sont en lien, démonstration sur demande.
@@ -91,13 +116,15 @@ Dépôt par glisser-déposer, contrôle de ce qui va changer, file d'envoi vers 
 <tr>
 <td width="50%" valign="top">
 
-**🏭 Supervision d'atelier en temps réel**
+**🏭 [Supervision d'atelier en temps réel](https://github.com/actia-mickael/supervision-atelier)**
 
 *Qui est à quel poste, maintenant ?*
 
 Écran d'atelier qui croise la présence et les déclarations de production pour faire ressortir les écarts, poste par poste. En cours de développement.
 
 `FastAPI` `React` `PostgreSQL`
+
+👉 [Voir la présentation](https://github.com/actia-mickael/supervision-atelier)
 
 </td>
 <td width="50%" valign="top">
