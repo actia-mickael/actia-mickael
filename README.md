@@ -52,9 +52,13 @@ un écran d'atelier, un calcul que plus personne n'ose toucher.
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
-<a href="https://github.com/actia-mickael/cotation-szondi"><img src="assets/szondi.png" alt="Du classeur Excel à l'application" width="50%"></a>
+<td width="50%" align="center">
+<a href="https://github.com/actia-mickael/cotation-szondi"><img src="assets/szondi.png" alt="Du classeur Excel à l'application" width="100%"></a>
 <br><sub><b>Du classeur Excel à l'application</b> · 32 572 formules devenues un logiciel de bureau</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/actia-mickael/sentinelle-alertes-boursieres"><img src="assets/sentinelle.png" alt="Sentinelle" width="100%"></a>
+<br><sub><b>Sentinelle</b> · l'annonce sur le téléphone, une minute après sa parution</sub>
 </td>
 </tr>
 </table>
@@ -193,13 +197,15 @@ Plus de 430 commits et 330 tests automatisés.
 </td>
 <td width="50%" valign="top">
 
-**🛰️ Sentinelle**
+**🛰️ [Sentinelle](https://github.com/actia-mickael/sentinelle-alertes-boursieres)**
 
-*L'annonce qui compte, sur le téléphone en quelques instants.*
+*L'annonce paraît à 14 h 47. Le téléphone vibre à 14 h 48.*
 
-Service autonome qui surveille les communiqués et dépôts réglementaires en quasi temps réel, les trie par règles explicables (sans LLM) et n'envoie que les alertes utiles sur Telegram. Sobre par construction : il tourne sur un micro-serveur.
+Une vigie dans le cloud qui lit communiqués et dépôts réglementaires jour et nuit, les trie par règles explicables, sans LLM, et n'envoie que trois à cinq alertes par jour sur Telegram. Zéro euro de fonctionnement.
 
 `Python` `FastAPI` `PostgreSQL` `Telegram`
+
+👉 [Voir la présentation](https://github.com/actia-mickael/sentinelle-alertes-boursieres)
 
 </td>
 </tr>
