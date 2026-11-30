@@ -43,7 +43,7 @@ et des systèmes d'IA taillés pour les PME et TPE.
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/actia-mickael/supervision-atelier"><img src="assets/supervision.png" alt="Supervision d'atelier" width="100%"></a>
-<br><sub><b>Supervision d'atelier</b> · qui est à quel poste, maintenant</sub>
+<br><sub><b>Supervision d'atelier</b> · présence et production, en direct</sub>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/actia-mickael/tradeact-decision-boursiere"><img src="assets/tradeact.png" alt="TradeAct" width="100%"></a>
@@ -77,7 +77,7 @@ Une plateforme qui lit vos sources toute la semaine et ne vous rend que l'essent
 
 **📦 [Chargement de conteneurs en 3D](https://github.com/actia-mickael/chargement-3d-conteneurs)**
 
-*Combien de colis dans ce conteneur ? La réponse, en 3D.*
+*Un conteneur rempli à 88 %, avant d'avoir posé le premier colis.*
 
 Les produits sont modélisés d'après leur forme réelle pour s'emboîter, le plan se construit en 3D pendant le calcul, et les opérateurs suivent l'ordre de chargement sur tablette.
 
@@ -92,9 +92,9 @@ Les produits sont modélisés d'après leur forme réelle pour s'emboîter, le p
 
 **🧠 [Du classeur Excel à l'application de bureau](https://github.com/actia-mickael/cotation-szondi)**
 
-*32 572 formules et 5 470 lignes de macros, remplacées par un double-clic.*
+*Votre classeur Excel tient l'activité à bout de bras. Jusqu'au jour où il lâche.*
 
-Application Windows autonome pour un praticien : saisie contrôlée, moteur de calcul vérifiable, dossiers suivis dans le temps, comptes rendus imprimables. Aucune donnée ne quitte le poste.
+32 572 formules et 5 470 lignes de macros remplacées par une application Windows autonome : saisie contrôlée, moteur de calcul vérifiable, dossiers suivis dans le temps, comptes rendus imprimables. Aucune donnée ne quitte le poste.
 
 `Tauri` `React` `TypeScript` `SQLite`
 
@@ -118,7 +118,7 @@ Dépôt par glisser-déposer, contrôle de ce qui va changer, file d'envoi vers 
 
 **🏭 [Supervision d'atelier en temps réel](https://github.com/actia-mickael/supervision-atelier)**
 
-*Qui est à quel poste, maintenant ?*
+*Un coup d'œil, et tout l'atelier est là.*
 
 Écran d'atelier qui croise la présence et les déclarations de production pour faire ressortir les écarts, poste par poste. En cours de développement.
 
@@ -173,7 +173,7 @@ L'application Android familiale qui règle la question : tirage de recettes selo
 
 **📈 [TradeAct](https://github.com/actia-mickael/tradeact-decision-boursiere)**
 
-*Mon terrain d'essai le plus exigeant.*
+*Un signal ne vaut que s'il a été vérifié après coup.*
 
 Outil d'aide à la décision boursière qui marie modèles statistiques et LLM : quatre modèles LightGBM empilés et évalués sans fuite de données, un débat entre agents haussier et baissier arbitré par un juge, une gestion du risque déterministe et un journal qui mesure après coup la justesse de chaque signal.
 
