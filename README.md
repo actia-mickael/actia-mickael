@@ -33,7 +33,7 @@ et des systèmes d'IA taillés pour les PME et TPE.
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/actia-mickael/veille-strategique-ia"><img src="assets/veille.png" alt="Veille stratégique IA" width="100%"></a>
-<br><sub><b>Veille stratégique IA</b> · la semaine, déjà synthétisée</sub>
+<br><sub><b>Veille stratégique IA</b> · lundi 7 h, tout est déjà lu</sub>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/actia-mickael/chargement-3d-conteneurs"><img src="assets/chargement-3d.png" alt="Chargement 3D" width="100%"></a>
@@ -64,9 +64,9 @@ et des systèmes d'IA taillés pour les PME et TPE.
 
 **🔎 [Veille stratégique pilotée par l'IA](https://github.com/actia-mickael/veille-strategique-ia)**
 
-*Chaque semaine, la veille est déjà faite.*
+*Lundi, 7 h : votre marché est déjà lu, trié et résumé.*
 
-La plateforme collecte les sources (RSS, web, recherche), écarte ce qui a déjà été dit les semaines précédentes, puis rédige des synthèses sourcées, livrées en PDF aux couleurs de l'entreprise. Elle apprend des retours de ses lecteurs.
+Une plateforme qui lit vos sources toute la semaine et ne vous rend que l'essentiel : sourcé, sans redite, ajusté à vos lectures. Un assistant construit vos veilles par simple dialogue. En production chez le client.
 
 `V3` `FastAPI` `React` `pgvector` `Claude`
 
