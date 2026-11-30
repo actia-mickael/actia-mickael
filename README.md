@@ -51,6 +51,12 @@ un écran d'atelier, un calcul que plus personne n'ose toucher.
 <br><sub><b>TradeAct</b> · une carte par valeur, tout se lit d'un coup d'œil</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center">
+<a href="https://github.com/actia-mickael/cotation-szondi"><img src="assets/szondi.png" alt="Du classeur Excel à l'application" width="50%"></a>
+<br><sub><b>Du classeur Excel à l'application</b> · 32 572 formules devenues un logiciel de bureau</sub>
+</td>
+</tr>
 </table>
 
 <p align="center"><sub>Captures des applications réelles. Cliquez sur une image pour ouvrir sa présentation.</sub></p>
