@@ -24,7 +24,7 @@ un écran d'atelier, un calcul que plus personne n'ose toucher.
 - 🏭 **Je parle atelier avant de parler algorithme.** Je connais l'ERP capricieux, le classeur Excel devenu vital et l'équipe qui n'a pas une minute à perdre.
 - 🤝 **Un seul interlocuteur, de l'idée à la mise en service.** Cadrage, architecture, développement, tests, déploiement et guide utilisateur.
 - 🧱 **Du solide, pas de la démo.** Des applications testées, conteneurisées et documentées, hébergeables chez vous comme dans le cloud.
-- 🎯 **L'IA là où elle rapporte.** LLM, RAG, vision, machine learning : seulement quand le métier y gagne, avec des garde-fous (sources citées, coûts suivis, données maîtrisées).
+- 🎯 **L'IA, seulement si elle rapporte.** L'IA n'est pas un réflexe. Si un simple programme Python fait le travail, il n'y aura pas d'IA pour faire joli. Et quand elle s'impose, elle arrive avec ses garde-fous : sources citées, coûts suivis, données maîtrisées.
 
 ---
 
