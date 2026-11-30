@@ -1,145 +1,261 @@
-# Bonjour, je suis Mickael Moisan 👋
+<div align="center">
 
-## AI Architect / Data Scientist | Partenaire des PME bretonnes et un peu plus
+# Mickaël Moisan
 
-🎯 **Consultant indépendant** — Ex-Directeur Technique de l'industrie manufacturière,
-spécialisé en Intelligence Artificielle, Data Science et applications web métier
-adaptées aux PME et TPE.
+### L'IA qui sort du labo et qui tourne dans votre entreprise.
 
-📍 Bretagne, France | 🏢 [ACT-IA](https://www.act-ia.fr)
+**Architecte IA & Data Scientist · Fondateur d'ACT-IA · Bretagne, France**
 
----
+27 ans dans l'industrie manufacturière, dont directeur technique.<br>
+Aujourd'hui je conçois, je développe et je mets en service des applications métier<br>
+et des systèmes d'IA taillés pour les PME et TPE.
 
-### 💼 Expertise
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me_contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mickael-moisan-42605774/)
+[![E-mail](https://img.shields.io/badge/E--mail-mickael.moisan@act--ia.fr-D97757?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:mickael.moisan@act-ia.fr)
 
-- **27 ans d'expérience industrielle** (ex-Directeur Technique)
-- Architecture IA & Data Engineering (formation Jedha)
-- Applications web métier full-stack, de la conception au déploiement
-- Machine Learning & Deep Learning
-- RAG, agents LLM & Fine-tuning
-- MLOps (MLflow, Docker, suivi d'expériences)
-- Big Data (PySpark, Databricks)
-- Déploiement sur mesure, compatible avec votre environnement IT
+</div>
 
 ---
 
-### 🏗️ Architecture de référence
+## Pourquoi travailler avec moi
 
-Mon socle éprouvé pour les applications métier : **full-stack async, containerisé,
-testé, portable** — pensé pour tourner aussi bien sur un serveur PME que dans le cloud.
+- 🏭 **Je parle atelier avant de parler algorithme.** 27 ans de terrain : je connais l'ERP capricieux, le classeur Excel devenu vital et l'équipe qui n'a pas une minute à perdre.
+- 🤝 **Un seul interlocuteur, de l'idée à la mise en service.** Cadrage, architecture, développement, tests, déploiement et guide utilisateur.
+- 🧱 **Du solide, pas de la démo.** Des applications testées, conteneurisées et documentées, hébergeables chez vous comme dans le cloud.
+- 🎯 **L'IA là où elle rapporte.** LLM, RAG, vision, machine learning : seulement quand le métier y gagne, avec des garde-fous (sources citées, coûts suivis, données maîtrisées).
+
+---
+
+## Réalisations
+
+### 💼 Pour mes clients
+
+> Code confidentiel, dépôts privés. Démonstration sur demande.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🔎 Veille stratégique pilotée par l'IA**
+
+*Chaque semaine, la veille est déjà faite.*
+
+La plateforme collecte les sources (RSS, web, recherche), écarte ce qui a déjà été dit les semaines précédentes, puis rédige des synthèses sourcées, livrées en PDF aux couleurs de l'entreprise. Elle apprend des retours de ses lecteurs.
+
+`V3` `FastAPI` `React` `pgvector` `Claude`
+
+</td>
+<td width="50%" valign="top">
+
+**📦 Chargement de conteneurs en 3D**
+
+*Combien de colis dans ce conteneur ? La réponse, en 3D.*
+
+Moteur d'optimisation de chargement pour objets volumineux : heuristiques géométriques, solveur sous contraintes et visualisation interactive du plan de chargement.
+
+`OR-Tools` `trimesh` `numba` `Three.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 Du classeur Excel à l'application de bureau**
+
+*32 572 formules et 5 470 lignes de macros, remplacées par un double-clic.*
+
+Application Windows autonome pour un praticien : saisie contrôlée, moteur de calcul vérifiable, dossiers suivis dans le temps, comptes rendus imprimables. Aucune donnée ne quitte le poste.
+
+`Tauri` `React` `TypeScript` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+**🖼️ Mise en ligne d'images produits**
+
+*L'équipe communication publie seule, sans passer par l'informatique.*
+
+Dépôt par glisser-déposer, contrôle de ce qui va changer, file d'envoi vers la boutique Shopify, bilan, historique et rejeu.
+
+`FastAPI` `React` `PostgreSQL` `Shopify`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🏭 Supervision d'atelier en temps réel**
+
+*Qui est à quel poste, maintenant ?*
+
+Écran d'atelier qui croise la présence et les déclarations de production pour faire ressortir les écarts, poste par poste. En cours de développement.
+
+`FastAPI` `React` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+**🌐 Site associatif autonome**
+
+*Les bénévoles publient sans toucher au code.*
+
+Site vitrine rapide et sobre : contenu géré depuis une interface d'administration, inscriptions aux évènements, adhésions en ligne. Ni serveur ni base de données à maintenir.
+
+`Astro` `Tailwind` `CMS`
+
+</td>
+</tr>
+</table>
+
+### 🚗 Vision par ordinateur
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[ParkScan AI](https://github.com/actia-mickael/parkscan)**
+
+*Le parking qui reconnaît ses résidents.*
+
+Plateforme SaaS multi-sites de contrôle d'accès par lecture de plaque, avec vérification de la marque du véhicule. Le modèle se réentraîne à partir des écarts validés par l'opérateur, et n'est promu que s'il fait mieux que le précédent. Conservation et anonymisation des données prévues dès la conception, 12 décisions d'architecture documentées.
+
+`YOLO` `OCR` `FastAPI` `React` `Airflow` `MLflow`
+
+</td>
+<td width="50%" valign="top">
+
+**[ALPR Engine](https://github.com/actia-mickael/Act-IA-alpr-engine)**
+
+*L'IA à capot ouvert.*
+
+Démonstration interactive qui montre le pipeline étape par étape : détection de la plaque, découpe, lecture des caractères, score de confiance. Détecteur YOLOv8 affiné sur 24 238 images, dont la moitié en conditions difficiles.
+
+▶️ [Essayer la démo en ligne](https://huggingface.co/spaces/Aligator722/APPLI_ALPR_Engine) *(une minute de réveil au premier lancement)*
+
+`YOLOv8` `fast-plate-ocr` `Gradio` `Docker`
+
+</td>
+</tr>
+</table>
+
+### 📈 Laboratoire personnel : finance quantitative et LLM
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**TradeAct** *(privé)*
+
+*Mon terrain d'essai le plus exigeant.*
+
+Outil d'aide à la décision boursière qui marie modèles statistiques et LLM : quatre modèles LightGBM empilés et évalués sans fuite de données, un débat entre agents haussier et baissier arbitré par un juge, une gestion du risque déterministe et un journal qui mesure après coup la justesse de chaque signal.
+
+Plus de 430 commits et 330 tests automatisés.
+
+`LightGBM` `LangGraph` `Claude` `MLflow` `Optuna`
+
+</td>
+<td width="50%" valign="top">
+
+**Sentinelle** *(privé)*
+
+*L'annonce qui compte, sur le téléphone en quelques instants.*
+
+Service autonome qui surveille les communiqués et dépôts réglementaires en quasi temps réel, les trie par règles explicables (sans LLM) et n'envoie que les alertes utiles sur Telegram. Sobre par construction : il tourne sur un micro-serveur.
+
+`Python` `FastAPI` `PostgreSQL` `Telegram`
+
+</td>
+</tr>
+</table>
+
+### 🧰 Et aussi
+
+- 📱 **[HebdoMiam](https://github.com/actia-mickael/hebdomiam)** : l'application Android familiale qui répond à « qu'est-ce qu'on mange cette semaine ? » avec tirage de recettes, liste de courses et export PDF. `Expo` `React Native`
+- 🔁 **[git_workflow](https://github.com/actia-mickael/git_workflow)** : surveillance automatique de dépôts Git, avec messages de commit et README rédigés par un LLM (Claude ou modèle local). `Python` `Ollama`
+- 📊 **[Prédiction de ventes](https://huggingface.co/spaces/Aligator722/sales-kayak-prediction)** : pipeline de gradient boosting avec démo en ligne. `XGBoost` `LightGBM` `CatBoost` `Gradio`
+
+---
+
+## Mon socle technique
+
+Un socle unique, éprouvé de projet en projet : **asynchrone, conteneurisé, testé, portable**. Il tourne aussi bien sur le serveur d'une PME que dans le cloud.
 
 ```
 ┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
-│  React 18 + Vite│────▶│  FastAPI (async) │────▶│  PostgreSQL 16  │
+│  React + Vite   │────▶│  FastAPI (async) │────▶│  PostgreSQL 16  │
 │  TypeScript     │ HTTP│  SQLAlchemy 2.0  │ SQL │  + pgvector     │
 │  Tailwind CSS   │◀────│  Pydantic v2     │◀────│  (embeddings)   │
 └─────────────────┘     └──────────────────┘     └─────────────────┘
         │                        │                         │
         └────────────────────────┴─────────────────────────┘
-                    Docker Compose · Alembic · pytest
-                    Couche IA : SDK Anthropic · RAG · LangGraph
+                 Docker Compose · Alembic · pytest · ruff
+              Couche IA : SDK Anthropic · RAG · LangGraph
 ```
-
-- **Backend** : Python 3.12, FastAPI + Uvicorn, SQLAlchemy 2.0 async, Alembic
-  (migrations), Pydantic v2, `structlog`, packaging `uv` / `pyproject.toml`
-- **Frontend** : React 18/19, Vite, TypeScript strict, Tailwind, Zustand, Axios
-- **Data** : PostgreSQL 16 / pgvector, JSONB, migrations versionnées
-- **Qualité** : `ruff`, `pytest` + `pytest-asyncio`, isolation par transaction
-- **Déploiement** : Docker Compose multi-services, multi-stage `base → dev → prod`
-
----
-
-### 🚀 Projets phares
-
-- **Veille stratégique IA** *(client)* — SaaS de veille automatisée : RAG sur
-  `pgvector` + `sentence-transformers`, synthèse LLM (Claude Haiku/Sonnet),
-  recherche web (Tavily), génération de rapports PDF. Stack FastAPI + React/TS.
-- **Optimisation logistique 3D** *(client)* — Moteur de bin-packing pour
-  containers : heuristiques géométriques (`trimesh`, `numba`, OR-Tools CP-SAT),
-  visualisation temps réel Three.js / react-three-fiber.
-- **Aide à la décision boursière** *(perso)* — Système décisionnel hybride
-  quant + LLM (aucune exécution de trade). Cœur prédictif : **4 modèles
-  LightGBM calibrés** (prix, géométrie de bougie, fondamentaux SEC
-  point-in-time) empilés par un **méta-modèle de stacking**, évalués en
-  **walk-forward purgé** (embargo, holdout gelé, anti-fuite). Couche
-  qualitative : **débat multi-agents haussier/baissier arbitré par un juge**
-  (LLM en mode *thinking* via SDK Anthropic), orchestré par un graphe
-  **LangGraph** à escalade conditionnelle, avec ancrage anti-hallucination
-  (chaque argument doit citer sa source). Un module de **fusion** combine
-  signaux quantitatifs et qualitatifs (détection concordance / divergence) et
-  un **score d'opportunité** pondère modèle, sentiment, potentiel analystes et
-  smart money. Le tout adossé à une **gestion du risque déterministe**
-  (dimensionnement ATR, stop-loss et trailing Chandelier, surveillance en
-  alerte), un **journal de signaux à boucle fermée** (mesure a posteriori,
-  intervalles de Wilson), backtest anti-look-ahead, paper trading, surveillance
-  intraday temps réel (WebSocket) et clustering de co-mouvement HRP.
-  Environnement de recherche MLflow + Optuna + JupyterLab.
-- **Prédiction de ventes ML** *(perso)* — Pipeline gradient boosting
-  (XGBoost / LightGBM / CatBoost), app Gradio déployée sur HuggingFace Spaces.
-
----
-
-### 🤖 Spécialiste Claude Code
-
-J'utilise **Claude Code** au quotidien comme partenaire d'ingénierie : mise en
-place de workspaces structurés (charte de stack, contextes hiérarchiques
-`CLAUDE.md`), orchestration multi-agents, skills et slash commands sur mesure,
-automatisation du workflow Git/PR. J'accompagne les équipes qui veulent intégrer
-un assistant de code IA dans leur flux de développement.
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic_SDK-191919?style=flat&logo=anthropic&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
-
----
-
-### 🛠️ Stack technique
-
-**Langages & Backend**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
-
-**Frontend**
-
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat&logo=tauri&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-**IA / Data Science**
-
-![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=flat&logo=ultralytics&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat&logo=xgboost&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat&logo=lightning&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat&logo=gradio&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-FBBF24?style=flat&logo=v&logoColor=black)
-
-**MLOps / Big Data**
-
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
-![Optuna](https://img.shields.io/badge/Optuna-2E4B9B?style=flat&logo=optuna&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-
-**Infra & Data**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 
 ---
 
-### 📫 Me contacter
+## 🤖 Claude Code au quotidien
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/mickael-moisan-42605774/)
-- 🌐 [act-ia.fr](https://www.act-ia.fr)
-- 📧 mickael.moisan@act-ia.fr
+Je développe avec **Claude Code** comme partenaire d'ingénierie : espaces de travail structurés, charte technique partagée, commandes sur mesure, orchestration de plusieurs agents, automatisation du flux Git. C'est ce qui me permet de livrer vite sans rogner sur les tests ni sur la documentation.
+
+J'accompagne aussi les équipes qui veulent intégrer un assistant de code IA dans leur façon de travailler.
+
+---
+
+## 🎓 Parcours Data Science
+
+Formé chez [Jedha](https://www.jedha.co/) : du nettoyage de données au déploiement de modèles en production.
+
+<details>
+<summary><b>Voir les six projets du parcours</b></summary>
+
+<br>
+
+| Bloc | Projet | Sujet |
+|:---:|---|---|
+| 1 | [Kayak](https://github.com/actia-mickael/jedha-bloc1-kayak) | Collecte web, API météo, pipeline de données vers le cloud |
+| 2 | [Speed Dating](https://github.com/actia-mickael/jedha-bloc2-speed-dating) | Analyse exploratoire, statistiques, visualisation |
+| 3 | [Conversion Rate](https://github.com/actia-mickael/jedha-bloc3-ml) | Machine learning supervisé, classification |
+| 4 | [AT&T Spam Detector](https://github.com/actia-mickael/jedha-bloc4-att) | Traitement du langage, deep learning |
+| 5 | [GetAround](https://github.com/actia-mickael/jedha-bloc5-getarround) | MLOps, API, déploiement cloud |
+| 6 | [Projet final ALPR](https://github.com/actia-mickael/jedha-bloc6-projet-final) | Vision par ordinateur, YOLO, OCR |
+
+</details>
+
+---
+
+<div align="center">
+
+### Un classeur Excel à bout de souffle ? Une tâche répétitive qui mange vos journées ? Une idée d'IA à valider ?
+
+**Parlons-en : le premier échange ne coûte qu'un café.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mickaël_Moisan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mickael-moisan-42605774/)
+[![E-mail](https://img.shields.io/badge/E--mail-mickael.moisan@act--ia.fr-D97757?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:mickael.moisan@act-ia.fr)
+
+</div>

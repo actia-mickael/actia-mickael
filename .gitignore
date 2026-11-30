@@ -3,3 +3,7 @@
 .env
 .env.*
 !.env.example
+
+# Codes de secours et secrets de compte : jamais dans le depot
+github-recovery-codes.txt
+*recovery-codes*
