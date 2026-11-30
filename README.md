@@ -6,7 +6,8 @@
 
 **Architecte IA & Data Scientist · Fondateur d'ACT-IA · Bretagne, France**
 
-27 ans dans l'industrie manufacturière, dont directeur technique.<br>
+27 ans dans l'industrie manufacturière, dont directeur technique,<br>
+puis une reconversion complète en data science et architecture IA (Jedha).<br>
 Aujourd'hui je conçois, je développe et je mets en service des applications métier<br>
 et des systèmes d'IA taillés pour les PME et TPE.
 
@@ -107,13 +108,13 @@ Site vitrine rapide et sobre : contenu géré depuis une interface d'administrat
 </tr>
 </table>
 
-### 🚗 Vision par ordinateur
+### 🚀 Mes produits et mon laboratoire
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[ParkScan AI](https://github.com/actia-mickael/parkscan)**
+**🚗 [ParkScan AI](https://github.com/actia-mickael/parkscan)**
 
 *Le parking qui reconnaît ses résidents.*
 
@@ -124,27 +125,20 @@ Plateforme SaaS multi-sites de contrôle d'accès par lecture de plaque, avec v�
 </td>
 <td width="50%" valign="top">
 
-**[ALPR Engine](https://github.com/actia-mickael/Act-IA-alpr-engine)**
+**📱 [HebdoMiam](https://github.com/actia-mickael/hebdomiam)**
 
-*L'IA à capot ouvert.*
+*« Qu'est-ce qu'on mange cette semaine ? »*
 
-Démonstration interactive qui montre le pipeline étape par étape : détection de la plaque, découpe, lecture des caractères, score de confiance. Détecteur YOLOv8 affiné sur 24 238 images, dont la moitié en conditions difficiles.
+L'application Android familiale qui règle la question : tirage de recettes selon la saison et les habitudes, liste de courses générée toute seule, export PDF à partager et statistiques du foyer. Tout reste sur le téléphone.
 
-▶️ [Essayer la démo en ligne](https://huggingface.co/spaces/Aligator722/APPLI_ALPR_Engine) *(une minute de réveil au premier lancement)*
-
-`YOLOv8` `fast-plate-ocr` `Gradio` `Docker`
+`Expo` `React Native` `TypeScript` `SQLite`
 
 </td>
 </tr>
-</table>
-
-### 📈 Laboratoire personnel : finance quantitative et LLM
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
-**TradeAct** *(privé)*
+**📈 TradeAct** *(privé)*
 
 *Mon terrain d'essai le plus exigeant.*
 
@@ -157,7 +151,7 @@ Plus de 430 commits et 330 tests automatisés.
 </td>
 <td width="50%" valign="top">
 
-**Sentinelle** *(privé)*
+**🛰️ Sentinelle** *(privé)*
 
 *L'annonce qui compte, sur le téléphone en quelques instants.*
 
@@ -168,12 +162,6 @@ Service autonome qui surveille les communiqués et dépôts réglementaires en q
 </td>
 </tr>
 </table>
-
-### 🧰 Et aussi
-
-- 📱 **[HebdoMiam](https://github.com/actia-mickael/hebdomiam)** : l'application Android familiale qui répond à « qu'est-ce qu'on mange cette semaine ? » avec tirage de recettes, liste de courses et export PDF. `Expo` `React Native`
-- 🔁 **[git_workflow](https://github.com/actia-mickael/git_workflow)** : surveillance automatique de dépôts Git, avec messages de commit et README rédigés par un LLM (Claude ou modèle local). `Python` `Ollama`
-- 📊 **[Prédiction de ventes](https://huggingface.co/spaces/Aligator722/sales-kayak-prediction)** : pipeline de gradient boosting avec démo en ligne. `XGBoost` `LightGBM` `CatBoost` `Gradio`
 
 ---
 
@@ -224,28 +212,6 @@ Un socle unique, éprouvé de projet en projet : **asynchrone, conteneurisé, te
 Je développe avec **Claude Code** comme partenaire d'ingénierie : espaces de travail structurés, charte technique partagée, commandes sur mesure, orchestration de plusieurs agents, automatisation du flux Git. C'est ce qui me permet de livrer vite sans rogner sur les tests ni sur la documentation.
 
 J'accompagne aussi les équipes qui veulent intégrer un assistant de code IA dans leur façon de travailler.
-
----
-
-## 🎓 Parcours Data Science
-
-Formé chez [Jedha](https://www.jedha.co/) : du nettoyage de données au déploiement de modèles en production.
-
-<details>
-<summary><b>Voir les six projets du parcours</b></summary>
-
-<br>
-
-| Bloc | Projet | Sujet |
-|:---:|---|---|
-| 1 | [Kayak](https://github.com/actia-mickael/jedha-bloc1-kayak) | Collecte web, API météo, pipeline de données vers le cloud |
-| 2 | [Speed Dating](https://github.com/actia-mickael/jedha-bloc2-speed-dating) | Analyse exploratoire, statistiques, visualisation |
-| 3 | [Conversion Rate](https://github.com/actia-mickael/jedha-bloc3-ml) | Machine learning supervisé, classification |
-| 4 | [AT&T Spam Detector](https://github.com/actia-mickael/jedha-bloc4-att) | Traitement du langage, deep learning |
-| 5 | [GetAround](https://github.com/actia-mickael/jedha-bloc5-getarround) | MLOps, API, déploiement cloud |
-| 6 | [Projet final ALPR](https://github.com/actia-mickael/jedha-bloc6-projet-final) | Vision par ordinateur, YOLO, OCR |
-
-</details>
 
 ---
 
