@@ -2,14 +2,15 @@
 
 # Mickaël Moisan
 
-### L'IA qui sort du labo et qui tourne dans votre entreprise.
+### 27 ans d'industrie. Aujourd'hui, je construis les outils qui m'y ont manqué.
 
-**Architecte IA & Data Scientist · Fondateur d'ACT-IA · Bretagne, France**
+**Fondateur d'ACT-IA · Architecte IA & Data Scientist · Bretagne, France**
 
-27 ans dans l'industrie manufacturière, dont directeur technique,<br>
-puis une reconversion complète en data science et architecture IA (Jedha).<br>
-Aujourd'hui je conçois, je développe et je mets en service des applications métier<br>
-et des systèmes d'IA taillés pour les PME et TPE.
+Je conçois, je développe et je mets en service des applications métier<br>
+et des systèmes d'IA pour les PME et TPE.<br>
+Ancien directeur technique, formé à la data science et à l'architecture IA (Jedha),<br>
+je pars du problème de terrain, pas de la technologie : un plan de chargement, une veille,<br>
+un écran d'atelier, un calcul que plus personne n'ose toucher.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Me_contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mickael-moisan-42605774/)
 [![E-mail](https://img.shields.io/badge/E--mail-mickael.moisan@act--ia.fr-D97757?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:mickael.moisan@act-ia.fr)
@@ -20,7 +21,7 @@ et des systèmes d'IA taillés pour les PME et TPE.
 
 ## Pourquoi travailler avec moi
 
-- 🏭 **Je parle atelier avant de parler algorithme.** 27 ans de terrain : je connais l'ERP capricieux, le classeur Excel devenu vital et l'équipe qui n'a pas une minute à perdre.
+- 🏭 **Je parle atelier avant de parler algorithme.** Je connais l'ERP capricieux, le classeur Excel devenu vital et l'équipe qui n'a pas une minute à perdre.
 - 🤝 **Un seul interlocuteur, de l'idée à la mise en service.** Cadrage, architecture, développement, tests, déploiement et guide utilisateur.
 - 🧱 **Du solide, pas de la démo.** Des applications testées, conteneurisées et documentées, hébergeables chez vous comme dans le cloud.
 - 🎯 **L'IA là où elle rapporte.** LLM, RAG, vision, machine learning : seulement quand le métier y gagne, avec des garde-fous (sources citées, coûts suivis, données maîtrisées).
