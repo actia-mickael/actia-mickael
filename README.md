@@ -31,13 +31,13 @@ et des systèmes d'IA taillés pour les PME et TPE.
 
 ### 💼 Pour mes clients
 
-> Code confidentiel, dépôts privés. Démonstration sur demande.
+> Code confidentiel, dépôts privés. Les présentations détaillées sont en lien, démonstration sur demande.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🔎 Veille stratégique pilotée par l'IA**
+**🔎 [Veille stratégique pilotée par l'IA](https://github.com/actia-mickael/veille-strategique-ia)**
 
 *Chaque semaine, la veille est déjà faite.*
 
@@ -45,29 +45,35 @@ La plateforme collecte les sources (RSS, web, recherche), écarte ce qui a déj�
 
 `V3` `FastAPI` `React` `pgvector` `Claude`
 
+👉 [Voir la présentation](https://github.com/actia-mickael/veille-strategique-ia)
+
 </td>
 <td width="50%" valign="top">
 
-**📦 Chargement de conteneurs en 3D**
+**📦 [Chargement de conteneurs en 3D](https://github.com/actia-mickael/chargement-3d-conteneurs)**
 
 *Combien de colis dans ce conteneur ? La réponse, en 3D.*
 
-Moteur d'optimisation de chargement pour objets volumineux : heuristiques géométriques, solveur sous contraintes et visualisation interactive du plan de chargement.
+Les produits sont modélisés d'après leur forme réelle pour s'emboîter, le plan se construit en 3D pendant le calcul, et les opérateurs suivent l'ordre de chargement sur tablette.
 
-`OR-Tools` `trimesh` `numba` `Three.js`
+`V3` `numba` `trimesh` `Three.js` `FastAPI`
+
+👉 [Voir la présentation](https://github.com/actia-mickael/chargement-3d-conteneurs)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**🧠 Du classeur Excel à l'application de bureau**
+**🧠 [Du classeur Excel à l'application de bureau](https://github.com/actia-mickael/cotation-szondi)**
 
 *32 572 formules et 5 470 lignes de macros, remplacées par un double-clic.*
 
 Application Windows autonome pour un praticien : saisie contrôlée, moteur de calcul vérifiable, dossiers suivis dans le temps, comptes rendus imprimables. Aucune donnée ne quitte le poste.
 
 `Tauri` `React` `TypeScript` `SQLite`
+
+👉 [Voir la présentation](https://github.com/actia-mickael/cotation-szondi)
 
 </td>
 <td width="50%" valign="top">
@@ -138,7 +144,7 @@ L'application Android familiale qui règle la question : tirage de recettes selo
 <tr>
 <td width="50%" valign="top">
 
-**📈 TradeAct** *(privé)*
+**📈 [TradeAct](https://github.com/actia-mickael/tradeact-decision-boursiere)**
 
 *Mon terrain d'essai le plus exigeant.*
 
@@ -148,10 +154,12 @@ Plus de 430 commits et 330 tests automatisés.
 
 `LightGBM` `LangGraph` `Claude` `MLflow` `Optuna`
 
+👉 [Voir la présentation](https://github.com/actia-mickael/tradeact-decision-boursiere)
+
 </td>
 <td width="50%" valign="top">
 
-**🛰️ Sentinelle** *(privé)*
+**🛰️ Sentinelle**
 
 *L'annonce qui compte, sur le téléphone en quelques instants.*
 
